@@ -3,8 +3,4 @@
 
 This is where I will put all of the other pages related to the project.
 
-## Project Overview
-
-## Roadmap
-
-## Research & Resources
+## 3/6/24 Page Added
